@@ -16,9 +16,9 @@ I'm still as curious as I was in my twelfth-grade computer science lab when I co
 
 ## Find me online
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mehnazpp/)
 [![Instagram](https://img.shields.io/badge/Instagram-B72C6B?style=for-the-badge)](https://www.instagram.com/YOUR_INSTAGRAM_HANDLE/)
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=6254B4&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=mehnazaneef&color=6254B4&style=for-the-badge)
 
 <!--
 **mehnazaneef/mehnazaneef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
